@@ -1,0 +1,7 @@
+{
+  "name": "MemoStore",
+  "description": "An interactive storytelling platform where your decisions shape branching narratives with multiple endings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

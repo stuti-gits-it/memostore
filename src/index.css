@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-serif-story {
+  font-family: 'Lora', Georgia, Cambria, serif;
+}
+
+.font-display-title {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+/* Theme: Midnight Violet (Dark Mode) */
+[data-theme='midnight-violet'] header {
+  background-color: rgba(22, 18, 38, 0.92) !important;
+  border-color: rgba(168, 85, 247, 0.25) !important;
+  color: #f3e8ff !important;
+}
+
+[data-theme='midnight-violet'] .bg-white\/90,
+[data-theme='midnight-violet'] .bg-white\/95,
+[data-theme='midnight-violet'] .bg-white {
+  background-color: rgba(25, 21, 42, 0.95) !important;
+  border-color: rgba(168, 85, 247, 0.25) !important;
+  color: #f3e8ff !important;
+}
+
+[data-theme='midnight-violet'] .text-purple-950,
+[data-theme='midnight-violet'] .text-neutral-900,
+[data-theme='midnight-violet'] .text-neutral-800 {
+  color: #f5f3ff !important;
+}
+
+[data-theme='midnight-violet'] .text-purple-700,
+[data-theme='midnight-violet'] .text-purple-600,
+[data-theme='midnight-violet'] .text-purple-800,
+[data-theme='midnight-violet'] .text-purple-900 {
+  color: #d8b4fe !important;
+}
+
+[data-theme='midnight-violet'] .bg-purple-50,
+[data-theme='midnight-violet'] .bg-purple-50\/80,
+[data-theme='midnight-violet'] .bg-purple-100 {
+  background-color: rgba(168, 85, 247, 0.16) !important;
+  color: #e9d5ff !important;
+}
+
+[data-theme='midnight-violet'] .border-purple-200,
+[data-theme='midnight-violet'] .border-purple-200\/80,
+[data-theme='midnight-violet'] .border-purple-200\/90,
+[data-theme='midnight-violet'] .border-purple-300 {
+  border-color: rgba(168, 85, 247, 0.28) !important;
+}
+
+/* Theme: Lavender Dusk (Deep Twilight Indigo) */
+[data-theme='lavender-dusk'] header {
+  background-color: rgba(22, 20, 42, 0.92) !important;
+  border-color: rgba(99, 102, 241, 0.25) !important;
+  color: #e0e7ff !important;
+}
+
+[data-theme='lavender-dusk'] .bg-white\/90,
+[data-theme='lavender-dusk'] .bg-white\/95,
+[data-theme='lavender-dusk'] .bg-white {
+  background-color: rgba(27, 24, 52, 0.95) !important;
+  border-color: rgba(99, 102, 241, 0.25) !important;
+  color: #e0e7ff !important;
+}
+
+[data-theme='lavender-dusk'] .text-purple-950,
+[data-theme='lavender-dusk'] .text-neutral-900,
+[data-theme='lavender-dusk'] .text-neutral-800 {
+  color: #eef2ff !important;
+}
+
+[data-theme='lavender-dusk'] .text-purple-700,
+[data-theme='lavender-dusk'] .text-purple-600,
+[data-theme='lavender-dusk'] .text-purple-800,
+[data-theme='lavender-dusk'] .text-purple-900 {
+  color: #c7d2fe !important;
+}
+
+[data-theme='lavender-dusk'] .bg-purple-50,
+[data-theme='lavender-dusk'] .bg-purple-50\/80,
+[data-theme='lavender-dusk'] .bg-purple-100 {
+  background-color: rgba(99, 102, 241, 0.16) !important;
+  color: #e0e7ff !important;
+}
+
+[data-theme='lavender-dusk'] .border-purple-200,
+[data-theme='lavender-dusk'] .border-purple-200\/80,
+[data-theme='lavender-dusk'] .border-purple-200\/90,
+[data-theme='lavender-dusk'] .border-purple-300 {
+  border-color: rgba(99, 102, 241, 0.28) !important;
+}
+
+/* Theme: Cozy Parchment */
+[data-theme='cozy-parchment'] header {
+  background-color: rgba(254, 252, 247, 0.92) !important;
+  border-color: rgba(217, 119, 6, 0.2) !important;
+}
+
+[data-theme='cozy-parchment'] .bg-white\/90,
+[data-theme='cozy-parchment'] .bg-white\/95,
+[data-theme='cozy-parchment'] .bg-white {
+  background-color: #fffefb !important;
+  border-color: rgba(217, 119, 6, 0.2) !important;
+}
